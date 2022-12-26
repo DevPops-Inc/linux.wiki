@@ -1,1 +1,0 @@
-These are documents I created the Fedora distribution of Linux. 

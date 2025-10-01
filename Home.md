@@ -1,4 +1,3 @@
 I documented confirmed solutions for Linux here.
 
-![GitHub Vic the Hedgehog](https://github.com/VicPhanDevOps/linux/assets/66754143/1beb3a91-ee47-4aee-aab4-c2240b9539c1)
-
+<img width="400" height="600" alt="Vonic" src="https://github.com/user-attachments/assets/5c61d55d-07a5-4fd0-b65d-d06cbcc6b8f8" />
